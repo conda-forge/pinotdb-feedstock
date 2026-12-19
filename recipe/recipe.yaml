@@ -1,6 +1,6 @@
 context:
   name: pinotdb
-  version: "9.2.2"
+  version: "10.0.3"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pinotdb-${{ version }}.tar.gz
-  sha256: 487637928c59e0546a8f36c31a1cdfe3dff965d555eec5da4f1e3a3c9bc9aead
+  sha256: 156ecd419501612e59812381d69bf594099aa6bce65605368be7e04a50d385df
 
 build:
   number: 0
